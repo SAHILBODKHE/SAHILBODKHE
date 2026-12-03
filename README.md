@@ -10,7 +10,7 @@ In the last 1.5 years I have designed and shipped six production AI systems as s
 
 ## Experience
 
-### Machine Learning Engineer, Agentiiv (Dec 2025 – Nov 2026)
+### Machine Learning Engineer, Agentiiv (Sep 2025 – Dec 2026)
 
 - Scaled the AI data product's ingestion on AWS, then Databricks: 939M rows landed from a client's 1,117-file, 275 GB archive with zero failed files, after a scan redesign that ran ~65x faster.
 - Architected a long-term memory service for AI agents: per-message fact extraction, write-time deduplication that retires outdated facts, and consolidation into per-scope summaries with a relationship graph (conversation, agent, project, user).
