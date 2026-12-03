@@ -4,7 +4,7 @@
 
 I build production agentic AI end to end, from the data underneath to the agents on top: multi-agent orchestration, retrieval (RAG), long-term agent memory, and evaluation that keeps model output verifiable.
 
-In the last 1.5 years I have designed and shipped six production AI systems as sole or lead engineer, serving multiple client organisations and data at billion-row scale.
+In the last 2 years I have designed and shipped six production AI systems as sole or lead engineer, serving multiple client organisations and data at billion-row scale.
 
 ---
 
